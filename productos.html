@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><link rel="shortcut icon" href="images/logo.jpeg" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <img src="images/logo.jpeg" alt="CONca">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="redes-header">
+        <a href="https://www.facebook.com/share/1HDs1mqNyH/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/concapublicidad.mx?igsh=ZTZoajlqMW1nOHRk"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <div class="cart" onclick="toggleCart()">🛒 <span id="count">0</span></div>
+</header>
+
+<section class="extra-diseno">
+
+    <div class="extra-box">
+        <h2>Servicio de Diseño Personalizado</h2>
+
+        <p>
+            Si deseas un diseño totalmente personalizado de acuerdo a tus ideas,
+            se aplicará un costo adicional.
+        </p>
+
+        <div class="precio-extra">
+            + $50 MXN
+        </div>
+
+        <p class="nota">
+            Este costo incluye la creación del diseño conforme a tus necesidades y ajustes básicos.
+        </p>
+    </div>
+
+</section>
+
+<section class="productos">
+
+    <h2>Últimos <span>Productos</span></h2>
+
+    <div class="contenedor-productos">
+        
+<div class="box">
+    <div class="image"><img src="images/poducto1.jpeg"></div>
+    <h3>Taza blanca</h3>
+    <div class="price">$50</div>
+    <button onclick="addCart('Taza blanca',50)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto2.jpeg"></div>
+    <h3>Taza mágica color fondo</h3>
+    <div class="price">$160</div>
+    <button onclick="addCart('Taza mágica color fondo',160)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto3.jpeg"></div>
+    <h3>Taza con glitter</h3>
+    <div class="price">$120</div>
+    <button onclick="addCart('Taza con glitter',120)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto4.jpeg"></div>
+    <h3>Taza cónica chica</h3>
+    <div class="price">$120</div>
+    <button onclick="addCart('Taza cónica chica',120)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto5.jpeg"></div>
+    <h3>Taza fondo color</h3>
+    <div class="price">$75</div>
+    <button onclick="addCart('Taza fondo color',75)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto6.jpeg"></div>
+    <h3>Taza filo color</h3>
+    <div class="price">$65</div>
+    <button onclick="addCart('Taza filo color',65)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto7.jpeg"></div>
+    <h3>Taza cónica grande</h3>
+    <div class="price">$180</div>
+    <button onclick="addCart('Taza cónica grande',180)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto8.jpeg"></div>
+    <h3>Sello printy 9511</h3>
+    <div class="price">$504</div>
+    <button onclick="addCart('Sello printy 9511',504)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto9.jpeg"></div>
+    <h3>Gorra estampada</h3>
+    <div class="price">$120</div>
+    <button onclick="addCart('Gorra estampada',120)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto10.jpeg"></div>
+    <h3>Playera niños</h3>
+    <div class="price">$180</div>
+    <button onclick="addCart('Playera niños',180)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto11.jpeg"></div>
+    <h3>Playera blanca</h3>
+    <div class="price">$180</div>
+    <button onclick="addCart('Playera blanca',180)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto12.jpeg"></div>
+    <h3>Playera tipo polo</h3>
+    <div class="price">$290</div>
+    <button onclick="addCart('Playera tipo polo',290)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto13.jpeg"></div>
+    <h3>Sello printy 4911</h3>
+    <div class="price">$150</div>
+    <button onclick="addCart('Sello 4911',150)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto14.jpeg"></div>
+    <h3>Sello printy 46130</h3>
+    <div class="price">$1190</div>
+    <button onclick="addCart('Sello 46130',1190)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto15.jpeg"></div>
+    <h3>Sello printy 4915</h3>
+    <div class="price">$250</div>
+    <button onclick="addCart('Sello 4915',250)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto16.jpeg"></div>
+    <h3>Sello printy 4913</h3>
+    <div class="price">$326</div>
+    <button onclick="addCart('Sello 4913',326)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto17.jpeg"></div>
+    <h3>Sello printy 4918</h3>
+    <div class="price">$350</div>
+    <button onclick="addCart('Sello 4918',350)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto18.jpeg"></div>
+    <h3>Sello printy 46145</h3>
+    <div class="price">$852</div>
+    <button onclick="addCart('Sello 46145',852)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto19.jpeg"></div>
+    <h3>Sello printy 4925</h3>
+    <div class="price">$300</div>
+    <button onclick="addCart('Sello 4925',300)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto20.jpeg"></div>
+    <h3>Sello printy 4638</h3>
+    <div class="price">$400</div>
+    <button onclick="addCart('Sello 4638',400)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto21.jpeg"></div>
+    <h3>Sello printy 4727</h3>
+    <div class="price">$600</div>
+    <button onclick="addCart('Sello 4727',600)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto22.jpeg"></div>
+    <h3>Logotipo acrílico 80cm</h3>
+    <div class="price">$7500</div>
+    <button onclick="addCart('Logotipo acrílico',7500)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto23.jpeg"></div>
+    <h3>Ficha de luz</h3>
+    <div class="price">Desde $1500</div>
+    <button onclick="addCart('Ficha de luz',1500)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto24.jpeg"></div>
+    <h3>Señalética acrílico</h3>
+    <div class="price">Desde $400</div>
+    <button onclick="addCart('Señalética',400)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto25.jpeg"></div>
+    <h3>Diseño de menú</h3>
+    <div class="price">$150</div>
+    <button onclick="addCart('Diseño menú',150)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto26.jpeg"></div>
+    <h3>Lona FRONT</h3>
+    <div class="price">$85</div>
+    <button onclick="addCart('Lona FRONT',85)">Agregar</button>
+</div>
+
+<div class="box">
+    <div class="image"><img src="images/producto27.jpeg"></div>
+    <h3>Lona MESH</h3>
+    <div class="price">$180</div>
+    <button onclick="addCart('Lona MESH',180)">Agregar</button>
+</div>
+
+<!-- carrito -->
+<div id="cartPanel" class="cart-panel">
+    <h3>Tu pedido</h3>
+    <ul id="list"></ul>
+    <p>Total: $<span id="total">0</span></p>
+    <button class="btn" onclick="sendOrder()">Enviar pedido</button>
+    <p id="folio"></p>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
